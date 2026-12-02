@@ -1,0 +1,9 @@
+# Install the CUDA-enabled PyTorch build separately if using an NVIDIA GPU.
+torch>=2.4
+numpy>=1.24
+pandas>=1.5
+scipy>=1.10
+soundfile>=0.12
+matplotlib>=3.7
+onnx
+onnxruntime
