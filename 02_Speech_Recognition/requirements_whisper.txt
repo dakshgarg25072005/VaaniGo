@@ -1,0 +1,11 @@
+# Keep your existing CUDA-enabled PyTorch installed; do NOT replace it with CPU torch.
+transformers>=4.57.0,<4.58
+accelerate>=1.1,<2
+jiwer>=4,<5
+numpy>=1.24
+pandas>=1.5
+matplotlib>=3.6
+scipy>=1.10
+soundfile>=0.12
+onnxruntime>=1.18
+safetensors>=0.4
