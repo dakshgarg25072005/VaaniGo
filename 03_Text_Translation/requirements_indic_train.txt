@@ -1,0 +1,11 @@
+# Install PyTorch for your CUDA environment separately.
+transformers==4.57.6
+peft==0.18.0
+accelerate>=1.1,<2
+sentencepiece>=0.2
+sacrebleu>=2.4,<3
+jiwer>=3,<5
+matplotlib>=3.8
+numpy>=1.26
+ctranslate2
+huggingface_hub
