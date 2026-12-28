@@ -115,6 +115,12 @@ python -m unittest discover -s 05_System_Integration -p "test_integration.py" -v
 
 The repository includes a compatible TTS helper and portable integration paths prepared from the original deployment. Their software tests have passed in a development environment. A fresh Pi installation and automatic startup of this packaged version still require hardware verification. The original prototype completed offline operation with the laptop disconnected.
 
+## Project Documentation
+
+- [Technical Project Report](06_Project_Documentation/VaaniGo_Project_Report_Public.pdf)
+- [Final Project Poster](06_Project_Documentation/VaaniGo_Project_Poster_Public.pdf)
+
+
 ## Next steps
 
 - Reduce Whisper inference latency and investigate silence-based recording.
