@@ -118,8 +118,3 @@ The repository includes a compatible TTS helper and portable integration paths p
 - Validate the final deployed recogniser and measure full-pipeline translation quality.
 - Develop a compact enclosure and verify repeatable cold-boot and audio reconnection behavior.
 
-## Project team
-
-Developed by the VaaniGo capstone team at Thapar Institute of Engineering & Technology.
-
-Krishang Bali · Daksh Garg · Rishabh Sharma · Shivansh Chugh · Lakshay Agarwal
