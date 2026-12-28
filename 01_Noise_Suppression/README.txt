@@ -1,3 +1,8 @@
+ORIGINAL CNN TRAINING GUIDE (historical)
+The commands below preserve the original experiment workflow and Windows paths.
+For final Raspberry Pi 4 deployment and measured results, see README.md and
+../05_System_Integration/README.md. Adjust local paths as needed.
+
 COMBINED RESIDUAL CNN NOISE SUPPRESSION
 =======================================
 
@@ -48,7 +53,7 @@ COMBINED RESIDUAL CNN NOISE SUPPRESSION
    and the valid-metric masks match. FP32 remains available. This does not
    guarantee INT8 is faster or better on the Pi.
 
-4. RASPBERRY PI 5 TEST (64-bit OS recommended)
+4. RASPBERRY PI TEST (64-bit OS; final prototype uses Pi 4 Model B)
    Copy pi_infer.py, requirements_pi.txt, deploy_config.json and the ONNX
    model(s) from the same training run into one directory on the Pi.
    Set up an environment:
@@ -84,7 +89,7 @@ COMBINED RESIDUAL CNN NOISE SUPPRESSION
    SI-SDR values are omitted and valid counts are reported. Noise levels and
    recording source groups depend on filenames/paths. Inspect split CSVs.
    SoundFile/SciPy replaces librosa decoding/resampling; 16 kHz WAV is preferred.
-   Old pipeline integration was not verified: full-width checkpoint keys and
+   At the time of writing this original training guide, pipeline integration was not verified: full-width checkpoint keys and
    normalization match the supplied original denoiser, but confirm in your own
    pipeline. Half-width models need the matching architecture. For ONNX use
    the supplied Pi inference implementation; it supports both model widths.
@@ -92,7 +97,7 @@ COMBINED RESIDUAL CNN NOISE SUPPRESSION
    Whisper WER/CER on held-out real Punjabi/Punglish speech before choosing a
    deployment model. Avoid repeatedly tuning against the final test set.
 
-6. LOCAL SMOKE TESTS PERFORMED
+6. LOCAL SMOKE TESTS AT THE TIME OF SCRIPT PREPARATION
    Python syntax validation; synthetic audio CSV dry run; one-epoch CPU
    training with small width, validation, checkpoint, loss plot, full test;
    Torch/NumPy frontend parity (max error 2.76e-7), STFT/ISTFT round-trip
