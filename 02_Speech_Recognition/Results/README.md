@@ -1,24 +1,36 @@
-# Whisper Training and Evaluation Results
+# Whisper retraining results
 
-This directory documents the training and evaluation
-of fine-tuned Whisper models for Punglish automatic
-speech recognition in VaaniGo.
+These archived curves document controlled Whisper training experiments. They are validation metrics, not scores for the earlier Punglish Small checkpoint used in the final Pi prototype.
 
-## Evaluation Objectives
+## Training loss
 
-- Monitor training and validation loss.
-- Evaluate transcription performance.
-- Measure Word Error Rate (WER).
-- Measure Character Error Rate (CER).
-- Assess recognition of Punjabi-English mixed speech.
-- Evaluate performance under noisy conditions.
-- Assess live microphone transcription.
+![Whisper archived training loss](loss_graph.png)
 
-## Development Status
+## Word error rate
 
-Whisper fine-tuning has been performed.
-Further evaluation and performance optimisation
-are ongoing.
+![Whisper archived word error rate](wer_graph.png)
 
-The results document individual model performance,
-not the complete end-to-end translation system.
+## Character error rate
+
+![Whisper archived character error rate](cer_graph.png)
+
+## Sentence accuracy
+
+![Whisper archived normalized sentence accuracy](accuracy_graph.png)
+
+WER and CER measure edit distance relative to reference words and characters respectively; lower values are better. Sentence accuracy measures exact normalized transcript matches. Roman-script spelling variation and punctuation normalization affect these metrics.
+
+## Summary of controlled comparisons
+
+| Version | Clean validation WER | Clean validation CER |
+| --- | ---: | ---: |
+| V1 | 49.39% | 17.09% |
+| V2 | 55.87% | 20.71% |
+| V3 | 49.39% | 16.54% |
+| V4 | 56.28% | 19.53% |
+
+The clean validation group contains 39 original recordings. For matched noisy validation, V3 yielded WER 54.25% and V1 yielded 54.66%. V3's pooled clean/noisy WER was 54.54%. Results are not a held-out-speaker benchmark.
+
+The final prototype instead uses the earlier Whisper Small checkpoint chosen after informal live comparison. A matched evaluation of this checkpoint is future work.
+
+[Speech recognition module](../README.md) · [Integrated prototype](../../05_System_Integration/)
