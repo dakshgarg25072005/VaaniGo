@@ -1,0 +1,5 @@
+# English inference on 64-bit Raspberry Pi OS
+numpy>=1.26,<3
+onnxruntime>=1.18,<2
+g2p-en==2.1.0
+nltk>=3.9.2,<4
