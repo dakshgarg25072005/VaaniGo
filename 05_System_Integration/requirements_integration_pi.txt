@@ -1,0 +1,10 @@
+# Install these inside a 64-bit Raspberry Pi OS Python environment.
+# GPIO Zero and its lgpio backend come from Raspberry Pi OS packages.
+numpy>=1.26,<3
+soundfile>=0.12
+onnxruntime>=1.18,<2
+faster-whisper>=1.1,<2
+ctranslate2>=4,<5
+sentencepiece>=0.2
+g2p-en==2.1.0
+nltk>=3.9.2,<4

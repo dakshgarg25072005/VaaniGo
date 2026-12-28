@@ -1,0 +1,13 @@
+metric,unit,terminal_run,button_run
+recording_window,s,7.00,7.00
+cnn,s,0.56,0.63
+whisper,s,11.92,13.42
+indic_chat,s,2.15,3.24
+fastspeech2,s,0.17,0.39
+hifigan_and_file_output,s,2.28,5.51
+processing_before_playback,s,17.07,23.20
+end_of_recording_to_end_of_playback,s,20.27,27.88
+capture_through_playback_approx,s,27.27,34.88
+peak_process_memory,MiB,1767,1707
+system_memory_available,MiB,1806,1861
+cpu_temperature_after_playback,C,38.9,38.5

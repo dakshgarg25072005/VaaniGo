@@ -1,0 +1,22 @@
+[Unit]
+Description=VaaniGo offline speech translator
+Wants=pipewire.service wireplumber.service
+After=pipewire.service wireplumber.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/VaaniGo
+Environment=PYTHONUNBUFFERED=1
+Environment=HF_HUB_OFFLINE=1
+Environment=VAANIGO_HOME=%h/vaani_go
+EnvironmentFile=%h/.config/vaanigo/audio.env
+ExecStartPre=%h/VaaniGo/.venv/bin/python %h/VaaniGo/05_System_Integration/connect_audio.py
+ExecStart=%h/VaaniGo/.venv/bin/python %h/VaaniGo/05_System_Integration/vaani_standalone_v2.py --shutdown
+TimeoutStartSec=180
+KillSignal=SIGINT
+TimeoutStopSec=60
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
