@@ -2,7 +2,9 @@
 
 VaaniGo is a working Punglish-to-English speech translation prototype. The Raspberry Pi 4 Model B (4 GB) runs speech enhancement, recognition, translation and speech synthesis locally. After the initial setup, the two-button interface can record, translate and speak without a laptop, Wi-Fi or an internet translation service.
 
-![The team's prototype with physical controls](prototype.jpg)
+<p align="center">
+  <img src="model.webp" width="800" alt="VaaniGo final hardware prototype">
+</p>
 
 ## Implemented pipeline
 

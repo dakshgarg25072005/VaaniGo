@@ -1,8 +1,8 @@
 # Raspberry Pi 4 wiring and controls
 
-![Breadboard and Raspberry Pi used in the VaaniGo prototype](prototype.jpg)
+![Final VaaniGo hardware with breadboard controls, Raspberry Pi, microphone and speaker](model.webp)
 
-The photograph shows the team's original breadboard. Use the table for wiring. The Python code uses Broadcom (BCM) GPIO numbering, and the header column gives the corresponding physical pin numbers.
+The photograph shows the completed breadboard prototype. Use the table for wiring. The Python code uses Broadcom (BCM) GPIO numbering, and the header column gives the corresponding physical pin numbers.
 
 Power off the Pi and disconnect its supply before changing wires. Use a common ground with the breadboard. Never connect a GPIO input directly to a 5 V supply.
 
