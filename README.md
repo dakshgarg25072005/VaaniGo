@@ -10,7 +10,11 @@ Developed as a B.Tech capstone project at Thapar Institute of Engineering & Tech
 
 ## Working prototype
 
-![VaaniGo Raspberry Pi prototype with physical recording and power controls](05_System_Integration/prototype.jpg)
+<p align="center">
+  <img src="05_System_Integration/model.webp" width="800" alt="VaaniGo physical prototype showing the Raspberry Pi, microphone, Bluetooth speaker and breadboard controls">
+</p>
+
+*Final VaaniGo hardware prototype.*
 
 - Standalone operation after initial setup, using physical buttons, LED indicators and a Bluetooth speaker.
 - All four AI inference stages run locally. No cloud translation API or internet connection is required during operation.
@@ -117,4 +121,3 @@ The repository includes a compatible TTS helper and portable integration paths p
 - Evaluate more speakers, noise conditions and conversational utterances using held-out data.
 - Validate the final deployed recogniser and measure full-pipeline translation quality.
 - Develop a compact enclosure and verify repeatable cold-boot and audio reconnection behavior.
-
