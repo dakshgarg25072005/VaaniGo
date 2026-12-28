@@ -1,7 +1,13 @@
+ORIGINAL WHISPER RETRAINING GUIDE (historical)
+These instructions preserve the controlled training experiments and local Windows paths.
+They do not describe the original Punglish Small checkpoint ultimately deployed.
+See README.md and ../05_System_Integration/README.md for final deployment.
+
 REFINED WHISPER ASR | Punjabi/Punglish (Roman script)
 ===================================================
 A new fine-tuning run from openai/whisper-small, NOT an old project checkpoint.
-This is speech-to-text. Text-to-text translation is a separate next phase.
+This document covers speech-to-text only. The final text translation module is
+in ../03_Text_Translation/.
 
 1. SETUP (Windows PowerShell)
 Extract ZIP into C:\whisper_test\whisper_refined\ (a separate folder).
@@ -32,8 +38,8 @@ Default: one fixed noisy variant per original, plus its CNN-denoised version and
 clean original; train 1065 and validate 117 examples if all files are present.
 Use --noise-per-clean 0 for all six noisy variants (more data and much longer).
 Use --clean-only for a separate clean experiment, or --no-cnn for clean+noisy.
-The half-width FP32 model is selected as the starting CNN candidate, not proven
-best for Raspberry Pi. Keep it fixed during this experiment.
+The half-width FP32 model is the fixed CNN candidate in this experiment.
+It was retained in the completed prototype after live listening comparisons.
 The bundled pi_infer.py is the same CNN preprocessing implementation used before.
 CSV paths are resolved locally; default paths assume Windows. Override CLI paths
 if needed. If moving datasets to Linux, replace Windows absolute CSV paths with
@@ -96,8 +102,8 @@ penalize script mismatch as well as recognition errors.
   python transcribe_whisper.py C:\whisper_test\noisy4.wav --cnn-model C:\whisper_test\cnn_combined_half\pi_deploy\cnn_fp32.onnx
 Short clips up to 30 seconds. Output is Roman Punjabi/Punglish text.
 
-9. RASPBERRY PI (later)
+9. RASPBERRY PI (original planning notes)
 The saved Hugging Face model is a reference checkpoint; Whisper Small is far larger
 than the CNN. Benchmark optimized CPU inference (e.g. CTranslate2 int8) separately
-and compare WER/latency before selecting the deployment model. No claim of real-time
-Pi performance or automatic Pi export is made in this package.
+and compare WER/latency before selecting the deployment model. These original training scripts do not automatically export models for Pi deployment.
+See ../05_System_Integration/ for the integrated prototype and recorded latency.
